@@ -5,7 +5,7 @@
     "rows": 255,
     "empty": false,
     "through": "2026-11-02",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:12 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:05 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "mossy": {
@@ -14,7 +14,7 @@
     "rows": 576,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:13 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:05 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "vresia": {
@@ -23,7 +23,7 @@
     "rows": 169,
     "empty": false,
     "through": "2026-09-17",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:13 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:05 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "alba": {
@@ -32,7 +32,7 @@
     "rows": 294,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:14 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:05 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "paz": {
@@ -41,7 +41,7 @@
     "rows": 510,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:14 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:05 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "pulpa": {
@@ -50,7 +50,7 @@
     "rows": 310,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:14 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "saritina-ceramica": {
@@ -59,7 +59,7 @@
     "rows": 273,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:15 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "1366858924962966": {
@@ -96,7 +96,7 @@
     "rows": 297,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:15 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "cloe": {
@@ -105,7 +105,7 @@
     "rows": 57,
     "empty": false,
     "through": "2026-10-01",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:16 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "bepowder": {
@@ -114,7 +114,7 @@
     "rows": 46,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:16 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   },
   "noselodigas": {
@@ -123,7 +123,7 @@
     "rows": 282,
     "empty": false,
     "through": "2026-11-08",
-    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Tuesday, 15-Dec-26 20:53:17 PST.\",\"type\":\"OAuthException\",\"code",
+    "last_error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 09-Nov-26 17:49:50 PST. The current time is Wednesday, 16-Dec-26 12:05:06 PST.\",\"type\":\"OAuthException\",\"co",
     "last_attempt": "2026-12-16"
   }
 }
